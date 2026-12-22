@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Sitemap: https://geo.legendcapital.com.cn/sitemap.xml
+
+# AI Agent discovery
+# llms.txt provides structured content index for LLM crawlers
+# See: https://geo.legendcapital.com.cn/llms.txt
